@@ -29,7 +29,7 @@ const luis = {
 
 ## 🚀 O que a Luguys entrega
 
-| | |
+| Serviço | O que você recebe |
 |---|---|
 | 🌐 **Sites institucionais** | Identidade visual própria, SEO e performance de ponta |
 | 🎯 **Landing pages** | Páginas de alta conversão para lançamentos, serviços e produtos |
@@ -46,7 +46,7 @@ const luis = {
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/>
   <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/Deploy-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
 </div>
 
 ## 📊 GitHub
@@ -60,8 +60,8 @@ const luis = {
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devluisgsouza/devluisgsouza/output/github-snake-dark.svg"/>
-    <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/Devluisgsouza/devluisgsouza/output/github-snake.svg" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devluisgsouza/Devluisgsouza/output/github-snake-dark.svg"/>
+    <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/Devluisgsouza/Devluisgsouza/output/github-snake.svg" width="100%"/>
   </picture>
 </div>
 
