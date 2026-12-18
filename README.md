@@ -4,10 +4,10 @@
 
 <img src="./assets/typing.svg" alt="Sites, landing pages, e-commerces e blogs com IA e 3D" width="100%"/>
 
-<a href="https://luguys.com.br"><img src="https://img.shields.io/badge/luguys.com.br-6F01F5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site da Luguys"/></a>
+<a href="https://luguys.com.br"><img src="https://img.shields.io/badge/luguys.com.br-6107FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site da Luguys"/></a>
 <a href="https://portfolio-alpha-gilt-97.vercel.app"><img src="https://img.shields.io/badge/Portfólio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/></a>
 <a href="https://www.linkedin.com/in/luis-guilherme-de-souza-7b5a75318/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:devlgsouza@gmail.com"><img src="https://img.shields.io/badge/E--mail-07E9A5?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="E-mail"/></a>
+<a href="mailto:devlgsouza@gmail.com"><img src="https://img.shields.io/badge/E--mail-00EDFD?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="E-mail"/></a>
 
 </div>
 
@@ -54,7 +54,7 @@ const luis = {
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Devluisgsouza&theme=tokyonight" alt="Resumo do perfil" width="100%"/>
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=Devluisgsouza&theme=tokyonight&hide_border=true&background=0D1117&ring=07E9A5&fire=6F01F5&currStreakNum=07E9A5&sideNums=A66BFF&locale=pt_BR" alt="Sequência de contribuições" height="170"/>
+  <img src="https://streak-stats.demolab.com/?user=Devluisgsouza&theme=tokyonight&hide_border=true&background=0D1117&ring=00EDFD&fire=6107FA&currStreakNum=00EDFD&sideNums=D928FD&locale=pt_BR" alt="Sequência de contribuições" height="170"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Devluisgsouza&theme=tokyonight" alt="Linguagens por repositório" height="170"/>
 </div>
 
@@ -71,10 +71,10 @@ const luis = {
 
 **Vamos tirar sua ideia do papel.** Fale com a Luguys:
 
-<a href="https://luguys.com.br"><img src="https://img.shields.io/badge/Solicitar%20orçamento-6F01F5?style=for-the-badge&logo=rocket&logoColor=white" alt="Solicitar orçamento"/></a>
+<a href="https://luguys.com.br"><img src="https://img.shields.io/badge/Solicitar%20orçamento-6107FA?style=for-the-badge&logo=rocket&logoColor=white" alt="Solicitar orçamento"/></a>
 
 <sub>💬 <i>"A IA não veio para tirar seu emprego, e sim para te ajudar a alcançar lugares mais altos."</i></sub>
 
-<img src="https://komarev.com/ghpvc/?username=Devluisgsouza&color=6F01F5&style=flat-square&label=visitas" alt="Visitas ao perfil"/>
+<img src="https://komarev.com/ghpvc/?username=Devluisgsouza&color=6107FA&style=flat-square&label=visitas" alt="Visitas ao perfil"/>
 
 </div>
