@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Luguys — Luis Guilherme de Souza, CEO e Founder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070D"/>
+      <stop offset="0.55" stop-color="#120726"/>
+      <stop offset="1" stop-color="#05110E"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A66BFF"/>
+      <stop offset="0.5" stop-color="#6F01F5"/>
+      <stop offset="1" stop-color="#07E9A5"/>
+    </linearGradient>
+    <radialGradient id="glowA"><stop offset="0" stop-color="#6F01F5" stop-opacity=".55"/><stop offset="1" stop-color="#6F01F5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0" stop-color="#07E9A5" stop-opacity=".35"/><stop offset="1" stop-color="#07E9A5" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/>
+    </pattern>
+    <style>
+      .t{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+      .orbA{animation:fa 9s ease-in-out infinite alternate}
+      .orbB{animation:fb 11s ease-in-out infinite alternate}
+      .title{animation:up 1.1s cubic-bezier(.2,.8,.2,1) both}
+      .sub{animation:up 1.1s .35s cubic-bezier(.2,.8,.2,1) both}
+      .line{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.4s .6s ease forwards}
+      .lon{transform-origin:1010px 160px;animation:turn 6s linear infinite}
+      .l2{animation-delay:-2s}.l3{animation-delay:-4s}
+      .orbit{transform-origin:1010px 160px;animation:spin 14s linear infinite}
+      @keyframes turn{0%{transform:scaleX(1)}50%{transform:scaleX(0)}100%{transform:scaleX(-1)}}
+      @keyframes fa{to{transform:translate(90px,30px)}}
+      @keyframes fb{to{transform:translate(-80px,-25px)}}
+      @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+      @keyframes draw{to{stroke-dashoffset:0}}
+      @keyframes spin{to{transform:rotate(360deg)}}
+    </style>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+  <circle class="orbA" cx="260" cy="80" r="260" fill="url(#glowA)"/>
+  <circle class="orbB" cx="980" cy="260" r="240" fill="url(#glowB)"/>
+
+  <g fill="none" stroke="url(#brand)" stroke-width="1.4" opacity=".85">
+    <circle cx="1010" cy="160" r="112"/>
+    <ellipse class="lon l1" cx="1010" cy="160" rx="112" ry="112"/>
+    <ellipse class="lon l2" cx="1010" cy="160" rx="112" ry="112"/>
+    <ellipse class="lon l3" cx="1010" cy="160" rx="112" ry="112"/>
+    <ellipse cx="1010" cy="160" rx="112" ry="30" stroke-opacity=".7"/>
+    <ellipse cx="1010" cy="108" rx="98" ry="24" stroke-opacity=".45"/>
+    <ellipse cx="1010" cy="212" rx="98" ry="24" stroke-opacity=".45"/>
+  </g>
+  <circle cx="1010" cy="160" r="150" fill="none" stroke="#FFFFFF" stroke-opacity=".08" stroke-dasharray="4 10"/>
+  <g class="orbit"><circle cx="1160" cy="160" r="5" fill="#07E9A5"/></g>
+  <g class="title">
+    <text x="80" y="150" class="t" font-size="96" font-weight="800" letter-spacing="6" fill="url(#brand)">LUGUYS</text>
+  </g>
+  <path class="line" d="M84 178H504" stroke="url(#brand)" stroke-width="3" stroke-linecap="round"/>
+  <g class="sub">
+    <text x="82" y="224" class="t" font-size="30" font-weight="600" fill="#FFFFFF">Luis Guilherme de Souza</text>
+    <text x="82" y="262" class="t" font-size="20" font-weight="500" fill="#B9B4C7" letter-spacing="1.5">CEO &amp; FOUNDER  ·  LUGUYS.COM.BR</text>
+  </g>
+</svg>
