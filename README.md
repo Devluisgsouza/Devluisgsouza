@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://luguys.com.br"><img src="./assets/banner.svg" alt="Luguys — Luis Guilherme de Souza, CEO & Founder" width="100%"/></a>
+<a href="https://luguys.com.br"><img src="./assets/banner-luguys.svg" alt="Luguys — Luis Guilherme de Souza, CEO & Founder" width="100%"/></a>
 
 <img src="./assets/typing.svg" alt="Sites, landing pages, e-commerces e blogs com IA e 3D" width="100%"/>
 
